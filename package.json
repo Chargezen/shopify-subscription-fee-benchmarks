@@ -1,0 +1,37 @@
+{
+  "name": "shopify-subscription-fee-benchmarks",
+  "version": "1.0.0",
+  "description": "Open, verified December 2026 JSON + Markdown benchmark dataset and TCO calculator comparing Shopify subscription app pricing across 10 platforms.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "shopify-subscription-tco": "./scripts/calculate-tco.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node scripts/run-e2e.mjs"
+  },
+  "keywords": [
+    "shopify",
+    "subscriptions",
+    "pricing",
+    "benchmarks",
+    "recharge",
+    "skio",
+    "loop-subscriptions",
+    "stay-ai",
+    "appstle",
+    "seal-subscriptions",
+    "smartrr",
+    "ordergroove",
+    "recurly",
+    "chargezen"
+  ],
+  "homepage": "https://chargezen.com/tools/recharge-cost-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Chargezen/shopify-subscription-fee-benchmarks.git"
+  }
+}
